@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: M-VAVE support / M-VAVE destek
+    url: https://www.m-vave.com/
+    about: Warranty, repairs and official firmware. / Garanti, tamir ve resmî firmware.
+  - name: Custom firmware list / Özel firmware listesi
+    url: https://github.com/anilalperoner/awesome-smk37
+    about: Every custom firmware, with links to its own issues. / Her özel firmware, kendi issue sayfalarına bağlantılarla.

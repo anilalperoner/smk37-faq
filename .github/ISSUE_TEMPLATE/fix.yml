@@ -1,0 +1,40 @@
+name: Share a fix / Çözüm paylaş
+description: A problem you solved, for the FAQ / Çözdüğün bir sorun, SSS için
+title: "[Fix] "
+labels: [fix]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fixes go into the FAQ with a source or a test on a real unit.
+        Çözümler bir kaynakla ya da gerçek bir cihazdaki denemeyle SSS'ye eklenir.
+  - type: input
+    id: firmware
+    attributes:
+      label: Model and firmware / Model ve firmware
+      placeholder: SMK-37 Pro, V016
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem / Sorun
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What fixed it / Ne düzeltti
+      description: Steps someone else can follow. / Başkasının izleyebileceği adımlar.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source, if any / Varsa kaynak
+      description: A manual page, a link, or "tested on my unit". / Kılavuz sayfası, bağlantı ya da "kendi cihazımda denedim".
+  - type: input
+    id: credit
+    attributes:
+      label: Credit / İsim
+      description: How to credit you, or leave empty. / Nasıl anılmak istersin; boş bırakabilirsin.

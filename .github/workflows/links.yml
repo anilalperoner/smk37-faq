@@ -1,0 +1,30 @@
+name: Links
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anchors and local links
+        run: python3 tools/check_links.py
+      - name: Web links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200,206,403,429
+            --exclude "github.com/anilalperoner/smk37-faq/issues/new"
+            --exclude "^https://www.reddit.com"
+            "*.md"
+          fail: true

@@ -1,0 +1,55 @@
+name: Question / Soru
+description: Ask about the SMK-37 Pro / SMK-37 Pro hakkında sor
+title: "[Q] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [FAQ](https://github.com/anilalperoner/smk37-faq/blob/main/FAQ.md) and [Troubleshooting](https://github.com/anilalperoner/smk37-faq/blob/main/TROUBLESHOOTING.md) first.
+        Önce [SSS](https://github.com/anilalperoner/smk37-faq/blob/main/FAQ.tr.md) ve [Sorun giderme](https://github.com/anilalperoner/smk37-faq/blob/main/TROUBLESHOOTING.tr.md)'ye bak.
+        English or Turkish, both are fine. / İngilizce ya da Türkçe yazabilirsin.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: SMK-37 Pro / Elite / MKE-P37 / Starrykey 37 Play
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware / Firmware sürümü
+      description: Stock V016, an older version, or a custom firmware and its version. / Stok V016, daha eski bir sürüm ya da bir özel firmware ve sürümü.
+      placeholder: SMK-37 Pro_016
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Computer or phone, and the program / Bilgisayar ya da telefon, ve program
+      placeholder: Windows 11, FL Studio 2025 / macOS 15, Logic / iPad, GarageBand
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection / Bağlantı
+      options:
+        - USB
+        - Bluetooth MIDI
+        - Bluetooth audio / Bluetooth ses
+        - MIDI out (3.5 mm)
+        - Not connected / Bağlı değil
+  - type: textarea
+    id: what
+    attributes:
+      label: What you did and what you see / Ne yaptın, ne görüyorsun
+      description: Steps, messages on the screen, what you expected. / Adımlar, ekrandaki mesajlar, ne bekliyordun.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send / Göndermeden önce
+      options:
+        - label: I did not attach M-VAVE files or a flash dump. / M-VAVE dosyası ya da flash dökümü eklemedim.
+          required: true
